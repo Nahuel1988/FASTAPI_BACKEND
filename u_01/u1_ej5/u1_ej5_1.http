@@ -1,0 +1,10 @@
+### Solicitud POST con request body en formato JSON para crear un nuevo ítem
+POST http://127.0.0.1:8000/items/
+Content-Type: application/json
+
+{
+    "name": "Laptop",
+    "description": "A high-performance laptop for gaming and work.",
+    "price": "1500.00",
+    "tax": "150.00"
+}

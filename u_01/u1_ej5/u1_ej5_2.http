@@ -1,0 +1,36 @@
+### This file contains HTTP requests for testing the PUT method on the /items/{item_id} endpoint of a FastAPI application. The requests include updating an item with and without query parameters, and a commented-out POST request for creating a new item.
+PUT http://127.0.0.1:8000/items/2?q=modo_debug
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Laptop",
+    "description": "An updated high-performance laptop for gaming and work.",
+    "price": "1600.00",
+    "tax": "160.00"
+}
+
+####
+PUT http://127.0.0.1:8000/items/1
+Content-Type: application/json
+Accept: application/json
+
+{
+    "name": "Laptop",
+    "description": "An updated high-performance laptop for gaming and work.",
+    "price": "1600.00",
+    "tax": "160.00"
+}
+
+###
+POST http://127.0.0.1:8000/items/
+Content-Type: application/json
+
+{
+    "name": "Laptop",
+    "description": "A high-performance laptop for gaming and work.",
+    "price": "1500.00",
+    "tax": "150.00"
+}
+
+
